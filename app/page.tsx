@@ -29,7 +29,7 @@ export default function HomePage() {
         A 3rd-year computer science student @ <a href="https://www.mcmaster.ca/" target="_blank">McMaster University.
         </a> 
         {/* todo add random photo on hover */}
-        &nbsp;Currently, I'm developing internal tooling as a part-time Software Developer at <a href="https://dishoncnc.com" target="_blank"> Dishon Limited.</a> I'll be joining <a href="https://ibm.com/" target="_blank">IBM</a> as a Data Scientist for all of 2027. 
+        &nbsp;Currently, I'm developing internal tooling as a part-time Software Developer at <a href="https://dishoncnc.com" target="_blank"> Dishon Limited.</a> I'll be joining <a href="https://ibm.com/" target="_blank">IBM</a> as a Data Scientist for next year. 
       </p>
       <ul className="list-disc pl-5 space-y-2 text-slate-700">
         <li>
